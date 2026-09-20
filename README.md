@@ -1,3 +1,3 @@
 # Design-and-Analysis-of-Algorithms
-DAA questions
+challenge questions
 
